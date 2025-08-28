@@ -72,7 +72,7 @@ const SidebarContentComponent = ({ navUser, changeNavGroupFunction }) => {
           <Plus /> New Chat
         </Button>
       </SidebarGroup>
-      <SidebarGroup>
+      {/* <SidebarGroup>
         <SidebarGroupLabel>Main Navigation</SidebarGroupLabel>
         <SidebarMenu>
           {data.navMain.map((item) => (
@@ -111,7 +111,7 @@ const SidebarContentComponent = ({ navUser, changeNavGroupFunction }) => {
             </Collapsible>
           ))}
         </SidebarMenu>
-      </SidebarGroup>
+      </SidebarGroup> */}
 
       {/* <SidebarGroup className="group-data-[collapsible=icon]:hidden">
             <SidebarGroupLabel>Quick Access</SidebarGroupLabel>
